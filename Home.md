@@ -1,0 +1,1 @@
+Welcome to the cryptocracy wiki! Here you will find documentation on the development pipeline, API contracts, technology summary, etc.
