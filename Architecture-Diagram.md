@@ -1,0 +1,1 @@
+![Architecture Diagram](https://lh6.googleusercontent.com/P4TwEuO9kDDA7kaPiBPM9NUvAw8T6Pfd59eWgw0eO0x2ZnCcfetNffg3QB8d0DIXIIsMqSv3zBabDw=w2560-h1406-rw)
