@@ -1,4 +1,5 @@
 # Development
+* Separate repos for each service and client.
 * [Docker](https://docs.docker.com/opensource/project/set-up-dev-env/)
 
 # Continuous Integration
