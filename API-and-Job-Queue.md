@@ -15,3 +15,12 @@ One major advantage that going with a redis-backed queue, is the control over wh
 
 ## AWS Simple Queue Service
 Great features out of the box, but ties us to hosting on AWS and developing within/around the AWS ecosystem.
+
+# Events
+* userCreate - receives: {userName: [string], password: [string]}, returns: ?
+* userChangePassword - receives: {userId: [string], oldPassword: [string], newPassword: [string]}, returns: ?
+* walletGenerate - 
+  * receives: {userId: [string], currency: [string]}
+  * returns: {userId: [string], currency: [string], }
+* walletTransferOut - receives: {currency: [string] (BTC||LTC||ETH), amount: [integer]}, returns: ?
+* 
