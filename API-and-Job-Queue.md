@@ -17,10 +17,21 @@ One major advantage that going with a redis-backed queue, is the control over wh
 Great features out of the box, but ties us to hosting on AWS and developing within/around the AWS ecosystem.
 
 # Events
-* userCreate - receives: {userName: [string], password: [string]}, returns: ?
-* userChangePassword - receives: {userId: [string], oldPassword: [string], newPassword: [string]}, returns: ?
-* walletGenerate - 
-  * receives: {userId: [string], currency: [string]}
-  * returns: {userId: [string], currency: [string], }
-* walletTransferOut - receives: {currency: [string] (BTC||LTC||ETH), amount: [integer]}, returns: ?
-* 
+* userCreate
+  * receives: {socketId: [string, required], userName: [string, required], password: [string, required]}
+  * returns: {socketId: [string, required], status: [string, required, options: [success, error]], JWT: [string, optional]}
+* userChangePassword
+  * receives: {socketId: [string, required], userId: [string, required], oldPassword: [string, required], newPassword: [string, required]}
+  * returns: {socketId: [string, required], status: [string, required, options: [success, error]]}
+* userSignIn
+  * receives: {socketId: [string, required], userName: [string, required], password: [string, required]}
+  * returns: {socketId: [string, required], status: [string, required, options: [success, error]], JWT: [string, optional]}
+* userLogOut
+  * receives: {socketId: [string, required], userId: [string, required], JWT: [string, required]}
+  * returns: {socketId: [string, required], status: [string, required, options: [success, error]]}
+* walletGenerate
+  * receives: {socketId: [string, required], userId: [string], currency: [string]}
+  * returns: {userId: [string], currency: [string], walletId: [string]}
+* walletTransferOut
+  * receives: {currency: [string, required, options: [BTC, LTC, ETH]], amount: [integer]}
+  * returns: {status: [string, required, options: [complete, processing, error]], transactionId: [string, required]}
