@@ -1,1 +1,1 @@
-![Flow Diagram](http://imgur.com/5Y9VE7m)
+[Flow Diagram](http://imgur.com/5Y9VE7m)
