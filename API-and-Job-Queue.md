@@ -39,6 +39,6 @@ Great features out of the box, but ties us to hosting on AWS and developing with
   * receives: {userId: [string, required], currency: [string, required, options: [BTC, LTC, ETH]]}
   * returns: {userId: [string, required], currency: [string, required, options: [BTC, LTC, ETH], amount: [integer]}
 * updateBalance
-  * receives: {userId: [string, required], currency: [string, required, options: [BTC, LTC, ETH]], amount: [integer]}
-  * returns: {userId: [string, required], status: [string, required, options: [success, error]]}
+  * receives: {userID: [string, required], currency: [string, required, options: [BTC, LTC, ETH]], amount: [integer]}
+  * returns: {userID: [string, required], status: [string, required, options: [success, error]]}
 * ...
