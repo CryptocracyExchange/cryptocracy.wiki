@@ -35,4 +35,10 @@ Great features out of the box, but ties us to hosting on AWS and developing with
 * walletTransferOut
   * receives: {currency: [string, required, options: [BTC, LTC, ETH]], amount: [integer]}
   * returns: {status: [string, required, options: [complete, processing, error]], transactionId: [string, required]}
+* checkBalance
+  * receives: {userId: [string, required], currency: [string, required, options: [BTC, LTC, ETH]]}
+  * returns: {userId: [string, required], currency: [string, required, options: [BTC, LTC, ETH], amount: [integer]}
+* updateBalance
+  * receives: {userId: [string, required], currency: [string, required, options: [BTC, LTC, ETH]], amount: [integer]}
+  * returns: {userId: [string, required], status: [string, required, options: [success, error]]}
 * ...
