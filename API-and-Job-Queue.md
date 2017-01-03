@@ -35,12 +35,10 @@ Great features out of the box, but ties us to hosting on AWS and developing with
 * walletTransferOut
   * receives: {currency: [string, required, options: [BTC, LTC, ETH]], amount: [integer]}
   * returns: {status: [string, required, options: [complete, processing, error]], transactionId: [string, required]}
-** balances
-* checkBalance
+* checkBalance (to check a desired usernames balance of specified currency type)
   * receives: {userID: [string, required], currency: [string, required, options: [BTC, LTC, ETH]]}
-* updateBalance
+* updateBalance (to increment or decrement desired usernames balance of specified currency type)
   * receives: {userID: [string, required], update: [integer], currency: [string, required, options: [BTC, LTC, ETH]] }
-* returnBalance
-  * the response event to 'checkBalance' & 'updateBalance'
+* returnBalance (response event to 'checkBalance' & 'updateBalance')
   * returns: {userID: [string, required], currency: [string, required, options: [BTC, LTC, ETH], amount: [integer]}
 * ...
