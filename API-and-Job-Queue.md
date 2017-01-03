@@ -38,7 +38,7 @@ Great features out of the box, but ties us to hosting on AWS and developing with
 * checkBalance
   * receives: {userID: [string, required], currency: [string, required, options: [BTC, LTC, ETH]]}
 * updateBalance
-  * receives: {userID: [string, required], currency: [string, required, options: [BTC, LTC, ETH]], amount: [integer]}
+  * receives: {userID: [string, required], update: [integer], currency: [string, required, options: [BTC, LTC, ETH]] }
 * returnBalance
   * the response event to 'checkBalance' & 'updateBalance'
   * returns: {userID: [string, required], currency: [string, required, options: [BTC, LTC, ETH], amount: [integer]}
