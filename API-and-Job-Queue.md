@@ -37,10 +37,9 @@ Great features out of the box, but ties us to hosting on AWS and developing with
   * returns: {status: [string, required, options: [complete, processing, error]], transactionId: [string, required]}
 * checkBalance
   * receives: {userID: [string, required], currency: [string, required, options: [BTC, LTC, ETH]]}
-* returnBalance
-  * the response event to 'checkBalance'
-  * returns: {userID: [string, required], currency: [string, required, options: [BTC, LTC, ETH], amount: [integer]}
 * updateBalance
   * receives: {userID: [string, required], currency: [string, required, options: [BTC, LTC, ETH]], amount: [integer]}
-  * returns: {userID: [string, required], status: [string, required, options: [success, error]]}
+* returnBalance
+  * the response event to 'checkBalance' & 'updateBalance'
+  * returns: {userID: [string, required], currency: [string, required, options: [BTC, LTC, ETH], amount: [integer]}
 * ...
