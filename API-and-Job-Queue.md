@@ -40,7 +40,7 @@ Great features out of the box, but ties us to hosting on AWS and developing with
 * updateBalance (to increment or decrement desired usernames balance of specified currency type)
   * receives: {userID: [string, required], update: [integer], currency: [string, required, options: [BTC, LTC, ETH]] }
 * returnBalance (response event to 'checkBalance' & 'updateBalance')
-  * returns: {userID: [string, required], currency: [string, required, options: [BTC, LTC, ETH], amount: [integer]}
+  * returns: {userID: [string, required], currency: [string, required, options: [BTC, LTC, ETH], balance: [integer]}
 * transactionBuy (returns/stores an openBuy and buyTransactionHistory list)
   * receives: {userID: [string, required], amount: [integer, required], price: [float, required], currency: [string, required]}
   * returns: [{price: [float, required], amount: [integer, required]}, required], [{price: [float, required], bought: [integer, required], from: [string, required], originalID: [string, required]}, required]
