@@ -41,9 +41,9 @@ Great features out of the box, but ties us to hosting on AWS and developing with
   * receives: {userID: [string, required], update: [integer], currency: [string, required, options: [BTC, LTC, ETH]] }
 * returnBalance (response event to 'checkBalance' & 'updateBalance')
   * returns: {userID: [string, required], currency: [string, required, options: [BTC, LTC, ETH], amount: [integer]}
-* transactionBuy
+* transactionBuy (returns/stores an openBuy and buyTransactionHistory list)
   * receives: {userID: [string, required], amount: [integer, required], price: [float, required], currency: [string, required]}
   * returns: [{price: [float, required], amount: [integer, required]}, required], [{price: [float, required], bought: [integer, required], from: [string, required], originalID: [string, required]}, required]
-* transactionSell
+* transactionSell (returns/stores an openSell and sellTransactionHistory list)
   * receives: {userID: [string, required], amount: [integer, required], price: [float, required], currency: [string, required]}
   * returns: [{price: [float, required], amount: [integer, required]}, required], [{price: [float, required], sold: [integer, required], to: [string, required], originalID: [string, required]}, required]
